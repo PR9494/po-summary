@@ -1,0 +1,13 @@
+po_number,vendor,item,quantity,unit_price,currency
+PO-1001,Acme Supply,Office chairs,10,125.00,USD
+PO-1002,Beacon Goods,Monitors,8,210.00,USD
+PO-1003,Cedar Trading,Keyboards,20,35.50,USD
+PO-1004,Delta Wholesale,Notebooks,50,4.20,USD
+PO-1005,Acme Supply,Desks,6,240.00,USD
+PO-1006,Beacon Goods,USB hubs,12,28.00,USD
+PO-1007,Cedar Trading,Mouse pads,30,8.00,USD
+PO-1008,Delta Wholesale,Pen sets,25,6.50,USD
+PO-1009,Acme Supply,Desk lamps,15,32.00,USD
+PO-1010,Beacon Goods,Headsets,5,75.00,USD
+PO-1011,Cedar Trading,Cables,40,5.25,USD
+PO-1012,Delta Wholesale,Folders,60,2.75,USD
